@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>AURA CAFE | 3D Interactive Coffee Experience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="content-wrapper">
+        <header>
+            <div class="logo">
+                <i class="fas fa-mug-hot"></i>
+                <span>AURA CAFE</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#story">Story</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section id="home" class="hero">
+                <div class="hero-text">
+                    <span class="subtitle">EST. 2026</span>
+                    <h1>Where <span class="glow">Flavor</span><br>Meets Atmosphere</h1>
+                    <p>Experience an award-winning fusion of artisanal coffee, curated ambiance, and immersive 3D artistry.</p>
+                    <div class="cta-buttons">
+                        <a href="#menu" class="btn primary">Explore Menu <i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn secondary">Reserve Table</a>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>15+</h3>
+                        <p>Specialty Coffees</p>
+                    </div>
+                    <div class="stat">
+                        <h3>4.9</h3>
+                        <p>Customer Rating</p>
+                    </div>
+                    <div class="stat">
+                        <h3>Award</h3>
+                        <p>Best Cafe Design '25</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="story" class="story">
+                <div class="story-grid">
+                    <div class="story-content">
+                        <div class="section-badge">Our Narrative</div>
+                        <h2>Crafted With <br><span class="accent">Soul & Precision</span></h2>
+                        <p>Nestled in the heart of the city, Aura Cafe is more than a coffee house — it's a sensory journey. Every bean is sourced from sustainable farms, roasted to perfection, and served with artistic flair. Our space merges modern minimalism with warm, organic textures, creating an inviting atmosphere that feels like a second home.</p>
+                        <ul class="story-highlights">
+                            <li><i class="fas fa-check-circle"></i> Single-origin beans roasted in-house daily.</li>
+                            <li><i class="fas fa-check-circle"></i> Zero-waste packaging and sustainable practices.</li>
+                            <li><i class="fas fa-check-circle"></i> Support for local artists and musicians.</li>
+                        </ul>
+                        <div class="signature">
+                            <i class="fas fa-leaf"></i>
+                            <span>100% Organic & Ethical</span>
+                        </div>
+                    </div>
+                    <div class="story-award-badge">
+                        <div class="award-card">
+                            <i class="fas fa-trophy"></i>
+                            <h4>International Cafe Design Award</h4>
+                            <p>Winner 2025 - Best Immersive Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="menu" class="menu">
+                <div class="section-header">
+                    <div class="section-badge">Sip & Savor</div>
+                    <h2>Signature <span class="accent">Creations</span></h2>
+                    <p>From velvety lattes to decadent pastries, each item tells a story.</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="card-icon"><i class="fas fa-mug-saucer"></i></div>
+                        <h3>Golden Latte</h3>
+                        <p>Turmeric, honey, oat milk, and espresso harmony.</p>
+                        <span class="price">$5.9</span>
+                    </div>
+                    <div class="menu-card">
+                        <div class="card-icon"><i class="fas fa-cookie-bite"></i></div>
+                        <h3>Caramel Croissant</h3>
+                        <p>Flaky, buttery, filled with silky caramel cream.</p>
+                        <span class="price">$4.5</span>
+                    </div>
+                    <div class="menu-card">
+                        <div class="card-icon"><i class="fas fa-blender"></i></div>
+                        <h3>Berry Aura Smoothie</h3>
+                        <p>Mixed berries, banana, almond milk, superfoods.</p>
+                        <span class="price">$7.2</span>
+                    </div>
+                    <div class="menu-card">
+                        <div class="card-icon"><i class="fas fa-mug-hot"></i></div>
+                        <h3>Whiskey Infused Brew</h3>
+                        <p>Cold brew with bourbon vanilla & smoked oak.</p>
+                        <span class="price">$8.9</span>
+                    </div>
+                    <div class="menu-card">
+                        <div class="card-icon"><i class="fas fa-seedling"></i></div>
+                        <h3>Matcha Heaven</h3>
+                        <p>Premium ceremonial matcha, coconut milk, agave.</p>
+                        <span class="price">$6.8</span>
+                    </div>
+                    <div class="menu-card">
+                        <div class="card-icon"><i class="fas fa-cake-candles"></i></div>
+                        <h3>Tiramisu Affogato</h3>
+                        <p>Espresso poured over mascarpone gelato.</p>
+                        <span class="price">$7.5</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="gallery" class="gallery">
+                <div class="section-header">
+                    <div class="section-badge">Atmosphere</div>
+                    <h2>The Aura <span class="accent">Experience</span></h2>
+                    <p>A glimpse into our award-winning aesthetic.</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center;">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-camera-retro"></i>
+                            <p>Interior Design</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center;">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-coffee"></i>
+                            <p>Artisanal Pours</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1525610553991-2bede1a236e2?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center;">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-store"></i>
+                            <p>Patio Seating</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1611162458324-aae1eb4129a4?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center;">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-seedling"></i>
+                            <p>Roasting Process</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="reviews" class="reviews">
+                <div class="section-header">
+                    <div class="section-badge">Testimonials</div>
+                    <h2>What Our <span class="accent">Guests Say</span></h2>
+                    <p>Over 2,500+ happy coffee lovers can't be wrong</p>
+                </div>
+                
+                <div class="carousel-container">
+                    <div class="carousel-track" id="reviewTrack">
+                        
+                        <div class="review-card carousel-item active">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"Absolutely magical experience! The 3D ambiance combined with their signature Golden Latte transported me to another world. Best coffee I've ever had."</p>
+                            <div class="reviewer">
+                                <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Sarah Johnson" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;"></div>
+                                <div class="reviewer-info">
+                                    <h4>Sarah Johnson</h4>
+                                    <span>Food Critic, Eater</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card carousel-item">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"The attention to detail is impeccable. From the immersive 3D art to the ethically sourced beans, Aura Cafe sets a new standard for specialty coffee."</p>
+                            <div class="reviewer">
+                                <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Michael Chen" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;"></div>
+                                <div class="reviewer-info">
+                                    <h4>Michael Chen</h4>
+                                    <span>Barista Champion '25</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card carousel-item">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p class="review-text">"Finally a cafe that understands ambiance! The caramel croissant is to die for, and the staff makes you feel like family. Will definitely return!"</p>
+                            <div class="reviewer">
+                                <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=100&q=80" alt="Emma Rodriguez" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;"></div>
+                                <div class="reviewer-info">
+                                    <h4>Emma Rodriguez</h4>
+                                    <span>Regular Customer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card carousel-item">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"The Whiskey Infused Brew changed my life! The 3D visual experience while sipping my coffee was surreal. Highly recommend to anyone visiting NYC."</p>
+                            <div class="reviewer">
+                                <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="David Park" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;"></div>
+                                <div class="reviewer-info">
+                                    <h4>David Park</h4>
+                                    <span>Coffee Enthusiast</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card carousel-item">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"A perfect blend of technology and tradition. The glassmorphism UI matches the modern, aesthetic feel of the physical cafe flawlessly."</p>
+                            <div class="reviewer">
+                                <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=80" alt="Jessica Lee" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;"></div>
+                                <div class="reviewer-info">
+                                    <h4>Jessica Lee</h4>
+                                    <span>Design Architect</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <div class="carousel-controls">
+                        <button id="prevBtn" aria-label="Previous Review"><i class="fas fa-chevron-left"></i></button>
+                        <button id="nextBtn" aria-label="Next Review"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="rating-summary">
+                    <div class="rating-badge">
+                        <div class="rating-number">4.9</div>
+                        <div class="rating-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Based on 2,847 reviews</p>
+                    </div>
+                    <div class="rating-awards">
+                        <i class="fas fa-award"></i>
+                        <span>Top 1% of cafes worldwide</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="hours" class="hours">
+                <div class="hours-container">
+                    <div class="hours-info">
+                        <div class="section-badge">Visit Us</div>
+                        <h2>Opening <span class="accent">Hours</span></h2>
+                        <div class="hours-grid">
+                            <div class="hour-item">
+                                <span class="day">Monday - Thursday</span>
+                                <span class="time">7:00 AM - 10:00 PM</span>
+                            </div>
+                            <div class="hour-item">
+                                <span class="day">Friday - Saturday</span>
+                                <span class="time">8:00 AM - 12:00 AM</span>
+                            </div>
+                            <div class="hour-item">
+                                <span class="day">Sunday</span>
+                                <span class="time">8:00 AM - 9:00 PM</span>
+                            </div>
+                        </div>
+                        <div class="special-note">
+                            <i class="fas fa-music"></i>
+                            <p>Live Jazz every Friday & Saturday from 7 PM - 9 PM</p>
+                        </div>
+                    </div>
+                    <div class="features-list">
+                        <div class="feature">
+                            <i class="fas fa-wifi"></i>
+                            <div>
+                                <h4>Free High-Speed WiFi</h4>
+                                <p>Perfect for remote work</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-parking"></i>
+                            <div>
+                                <h4>Valet Parking</h4>
+                                <p>Complimentary for guests</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-wheelchair"></i>
+                            <div>
+                                <h4>Wheelchair Accessible</h4>
+                                <p>Friendly for all guests</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-dog"></i>
+                            <div>
+                                <h4>Pet Friendly Patio</h4>
+                                <p>Bring your furry friends</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="contact">
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="section-badge">Get in Touch</div>
+                        <h2>Reserve Your <span class="accent">Moment</span></h2>
+                        <p>Step into an award-winning cafe where 3D art comes alive. Book your table or order ahead.</p>
+                        <div class="details">
+                            <div class="detail-item"><i class="fas fa-map-marker-alt"></i> 77 Aura Lane, NYC 10001</div>
+                            <div class="detail-item"><i class="fas fa-phone-alt"></i> +1 (212) 555-7890</div>
+                            <div class="detail-item"><i class="fas fa-envelope"></i> hello@auracafe.com</div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                            <a href="#" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="reserveForm">
+                            <input type="text" id="guest-name" name="guest-name" placeholder="Full Name" required>
+                            <input type="email" id="guest-email" name="guest-email" placeholder="Email Address" required>
+                            <input type="tel" id="guest-phone" name="guest-phone" placeholder="Phone Number">
+                            <select id="guest-count" name="guest-count">
+                                <option value="1-2">Number of Guests (1-2)</option>
+                                <option value="3-4">3-4 Guests</option>
+                                <option value="5-6">5-6 Guests</option>
+                                <option value="7-8">7-8 Guests</option>
+                            </select>
+                            <input type="date" id="reserve-date" name="reserve-date" placeholder="Preferred Date">
+                            <select id="reserve-time" name="reserve-time">
+                                <option value="">Preferred Time</option>
+                                <option value="8am-10am">8:00 AM - 10:00 AM</option>
+                                <option value="10am-12pm">10:00 AM - 12:00 PM</option>
+                                <option value="12pm-2pm">12:00 PM - 2:00 PM</option>
+                                <option value="2pm-4pm">2:00 PM - 4:00 PM</option>
+                                <option value="4pm-6pm">4:00 PM - 6:00 PM</option>
+                                <option value="6pm-8pm">6:00 PM - 8:00 PM</option>
+                                <option value="8pm-10pm">8:00 PM - 10:00 PM</option>
+                            </select>
+                            <textarea id="special-requests" name="special-requests" placeholder="Special Requests (dietary, occasion, etc.)" rows="3"></textarea>
+                            <button type="submit" class="btn primary">Reserve Now <i class="fas fa-calendar-check"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4><i class="fas fa-mug-hot"></i> AURA CAFE</h4>
+                        <p>Where every sip is an award-winning art piece.</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <a href="#home">Home</a>
+                        <a href="#story">Story</a>
+                        <a href="#menu">Menu</a>
+                        <a href="#gallery">Gallery</a>
+                        <a href="#reviews">Reviews</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Newsletter</h4>
+                        <form class="newsletter-form" id="newsletterForm">
+                            <input type="email" id="newsletter-email" name="newsletter-email" placeholder="Your email" required>
+                            <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                        <p>Get exclusive offers & updates</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 AURA CAFE — Crafted with <i class="fas fa-heart"></i> for coffee lovers worldwide.</p>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.128.0/build/three.module.js"
+            }
+        }
+    </script>
+
+    <script type="module" src="main.js"></script>
+    <script src="interactions.js" defer></script>
+</body>
+</html>
